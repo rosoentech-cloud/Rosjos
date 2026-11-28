@@ -1077,3 +1077,16 @@
 }
 .contact-pill:hover { background: rgba(255, 255, 255, 0.2); }
 .contact-pill svg { width: 18px; height: 18px; }
+
+/* ---------- Course and exam tags ---------- */
+.tag-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--teal-50);
+  border: 1px solid var(--teal-100);
+  color: var(--teal-900);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.tag-title { font-weight: 800; color: var(--ink); margin: 0 0 18px; font-size: 1.05rem; }
